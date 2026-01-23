@@ -19,20 +19,20 @@
 
 ```bash
 # Клонувати репозиторій
-git clone https://github.com/your-username/nginx-config-generator.git
+git clone https://github.com/Hanashiko/nginx-config-generator.git
 cd nginx-config-generator
 
 # Зробити скрипт виконуваним
-chmod +x nginx-config-generator.sh
+chmod +x main.sh
 
 # Запустити
-./nginx-config-generator.sh
+./main.sh
 ```
 
 Або одною командою:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/your-username/nginx-config-generator/main/nginx-config-generator.sh -o nginx-config-generator.sh && chmod +x nginx-config-generator.sh && ./nginx-config-generator.sh
+curl -sL https://raw.githubusercontent.com/Hanashiko/nginx-config-generator/master/main.sh -o nginx-config-generator.sh && chmod +x nginx-config-generator.sh && ./nginx-config-generator.sh
 ```
 
 ## 📖 Використання
@@ -40,7 +40,7 @@ curl -sL https://raw.githubusercontent.com/your-username/nginx-config-generator/
 ### Інтерактивний режим
 
 ```bash
-./nginx-config-generator.sh
+./main.sh
 ```
 
 Скрипт покаже меню з доступними типами конфігурацій:
@@ -65,7 +65,7 @@ curl -sL https://raw.githubusercontent.com/your-username/nginx-config-generator/
 ### Зміна директорії для конфігів
 
 ```bash
-OUTPUT_DIR=/etc/nginx/sites-available ./nginx-config-generator.sh
+OUTPUT_DIR=/etc/nginx/sites-available ./main.sh
 ```
 
 ## 🎯 Типи конфігурацій
